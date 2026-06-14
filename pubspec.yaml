@@ -1,0 +1,21 @@
+name: atik_haircut_cashier
+description: Aplikasi Kasir Barbershop Modern ATIK HAIRCUT
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  intl: ^0.18.1
+  pdf: ^3.10.4
+  printing: ^5.11.0
+  google_fonts: ^6.1.0
+
+flutter:
+  uses-material-design: true
